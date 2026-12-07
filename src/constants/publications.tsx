@@ -26,18 +26,21 @@ export const PUBLICATIONS = [
             {
                 title: (
                     <p>
-                        M.A.Islam, “Distributed architecture for decentralized application”, in BCRA <code>Under Review</code>: 
-                        Blockchain: Research and Applications an open-access academic journal published by Elsevier.
-                        DOI:{" "}
+                        DORI: A Distributed Observation and Reconciliation Interface for 
+                        Multi-Source Blockchain Event Synchronization in Cloud-Native Systems, Future Internet, 
+                        <strong>Special Issue: </strong>Cloud Computing and Service Computing: Synergies, Innovations, and Future Directions 
+.                       DOI:{" "}
                         <a
-                            href="https://www.scimagojr.com/journalsearch.php?q=21101101317&tip=sid&clean=0"
+                            href="https://doi.org/10.21203/rs.3.rs-10608420/v1"
                             className="text-cyan-500 hover:underline"
                         >
-                            Journal Link
+                            10.21203/rs.3.rs-10608420/v1
                         </a>
+                        .
+                       <br/>💰 <b>Funded by the <i>Norway Armed Forces</i> 🇳🇴.</b>
                     </p>
                 ),
-                image: "images/publisher/bcra.jpg",
+                image: "images/publisher/mdpi.jpg",
             },
         ],
     },
@@ -95,15 +98,30 @@ export const PUBLICATIONS = [
                 ),
                 image: "images/publisher/icse-2026-logo.png",
             },
+        ],
+    },
+
+    {
+        title: "Preprints",
+        icon: <IoDocumentText className="size-10 rounded-xl text-cyan-500" />,
+        points: [
             {
                 title: (
                     <p>
-                        M.A.Islam, S. Karmaker, S. Sikder, Md Sadek Ferdous, “Horizontal Polynomial Accumulators for Batch-Initialized Zero-Knowledge Membership Proofs”, in 🇳🇱 ACM-CCS 2026 → ACM Conference on 
-                        Computer and Communications Security 2026, The Hague, The Netherlands. 
+                        S. Karmaker, S. Sikder, <b>Md. Ariful Islam</b>, and M. S. Ferdous,
+                        “Polynomial Batch Accumulators for Onboarding-Dominant
+                        Zero-Knowledge Membership Proofs”, Cryptology ePrint Archive,
+                        Paper 2026/2714, 2026. Preprint:{" "}
+                        <a
+                            href="https://eprint.iacr.org/2026/2714"
+                            className="text-cyan-500 hover:underline"
+                        >
+                            eprint.iacr.org/2026/2714
+                        </a>
                     </p>
                 ),
-                image: "images/publisher/ccs.jpeg",
-            }
+                image: "images/publisher/iacr.png",
+            },
         ],
     },
 

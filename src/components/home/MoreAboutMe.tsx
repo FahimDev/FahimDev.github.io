@@ -10,9 +10,42 @@ export default function MoreAboutMe() {
             <div>
                 <h2 className="text-2xl mb-4">About Me</h2>
                 <p className="text-base font-light">
-                Software engineer with 5+ years of experience delivering backend and decentralize Web3 solutions for government and international clients. 
-                Expert in blockchain-based services and Event Driven Microservice Architecture, with research published in ACM, IEEE Access, and ICBC. 
-                Led a Norway Government–funded blockchain project and actively foster team growth and collaboration.
+                    Senior Software Engineer at Brain Station 23 PLC, an international software services firm serving clients in more than 30 countries.
+                    Across nearly six years of full-time engineering, I have pursued one research agenda since 2022:{" "}
+                    <b className="text-cyan-500">making events trustworthy as more parties depend on them</b>. Each study widened who relies on an event:
+                </p>
+                <ul className="my-4 flex flex-col gap-3 border-l border-cyan-500 pl-4 text-base font-light">
+                    <li>
+                        <b className="text-cyan-500">2022</b> <b>Machine events.</b> In agricultural IoT, a sensor reading triggers an automated adjustment to growing conditions.
+                        <span className="block text-sm italic opacity-70">First author, ACM ICCA 2022</span>
+                    </li>
+                    <li>
+                        <b className="text-cyan-500">2023</b> <b>Institutional events.</b> I took the question across institutional boundaries: how healthcare providers and government agencies can exchange records under shared policies. I initiated this Bangladesh–Norway collaboration, supported by Research Council of Norway grant 308909 and recorded in Norway’s National Research Archive (<a href="https://nva.sikt.no/registration/0198cc567ba6-4ea10d58-faed-47f1-bac3-62b36f006afb" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">NVA</a>).
+                        <span className="block text-sm italic opacity-70">First author, IEEE Access</span>
+                    </li>
+                    <li>
+                        <b className="text-cyan-500">2024</b> <b>Value-bearing events.</b> Digital marketplaces where events carry value and commission is shared among stakeholders.
+                        <span className="block text-sm italic opacity-70">Co-author, IEEE ICBC 2024 workshop</span>
+                    </li>
+                    <li>
+                        <b className="text-cyan-500">2026</b> <b>Shared events across organizations.</b> How independent organizations coordinate around shared, auditable events.
+                        <span className="block text-sm italic opacity-70">Co-author, WETSEB 2026, co-located with ICSE</span>
+                    </li>
+                    <li>
+                        <b className="text-cyan-500">2026</b> <b>Contested events.</b> In <a href="https://doi.org/10.21203/rs.3.rs-10608420/v1" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">DORI</a>, what happens when sources disagree about an event that downstream services may already have acted on.
+                        <span className="block text-sm italic opacity-70">First author, accepted at Future Internet</span>
+                    </li>
+                    <li>
+                        <b className="text-cyan-500">2026</b> <b>Trust without disclosure.</b> Extending into applied cryptography: a <a href="https://eprint.iacr.org/2026/2714" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">zero-knowledge membership-proof preprint</a> asks how a system can verify roster membership without revealing a member’s secret.
+                        <span className="block text-sm italic opacity-70">Co-author, IACR Cryptology ePrint 2026/2714</span>
+                    </li>
+                    <li>
+                        <b className="text-cyan-500">Next</b> <b>Events across infrastructures.</b> Geo-distributed systems and a unified protocol that lets blockchains, cloud brokers and on-premises brokers interoperate.
+                    </li>
+                </ul>
+                <p className="text-base font-light">
+                    Alongside this agenda, I led team FinCube to a category win at the AWS Global Vibe AI Coding Hackathon 2025 and represented Bangladesh at the{" "}
+                    <a href="https://ibcol.org/" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">International Blockchain Olympiad (IBCOL)</a> 2021 after national selection.
                 </p>
                 <hr className="border border-white my-7" />
                 <h2 className="text-2xl mb-4">Top Expertise</h2>
