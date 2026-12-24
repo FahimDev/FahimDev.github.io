@@ -26,18 +26,21 @@ export const PUBLICATIONS = [
             {
                 title: (
                     <p>
-                        DORI: A Distributed Observation and Reconciliation Interface for 
-                        Multi-Source Blockchain Event Synchronization in Cloud-Native Systems, Future Internet, 
-                        <strong>Special Issue: </strong>Cloud Computing and Service Computing: Synergies, Innovations, and Future Directions 
-.                       DOI:{" "}
+                        <b>Md. Ariful Islam</b>, S. Sikder, D. Maitra, Md. Antonin Islam,
+                        A. Y. Raad, M. S. U. Miah, and M. M. I. Khan, “DORI: A Distributed
+                        Observation and Reconciliation Interface for Multi-Source Blockchain
+                        Event Synchronization in Cloud-Native Systems”, Future Internet (MDPI),
+                        vol. 18, no. 12, art. 689, 2026.{" "}
+                        <strong>Special Issue: </strong>Cloud Computing and Service Computing:
+                        Synergies, Innovations, and Future Directions. DOI:{" "}
                         <a
-                            href="https://doi.org/10.21203/rs.3.rs-10608420/v1"
+                            href="https://doi.org/10.3390/fi18120689"
                             className="text-cyan-500 hover:underline"
                         >
-                            10.21203/rs.3.rs-10608420/v1
+                            10.3390/fi18120689
                         </a>
                         .
-                       <br/>💰 <b>Funded by the <i>Norway Armed Forces</i> 🇳🇴.</b>
+                        <br />⚔️ <b>Funded by <i>Forsvaret</i> (Norwegian Armed Forces), Research Department, PO No. 4502825415 🇳🇴.</b>
                     </p>
                 ),
                 image: "images/publisher/mdpi.jpg",

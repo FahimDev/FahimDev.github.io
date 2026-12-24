@@ -20,7 +20,7 @@ export default function MoreAboutMe() {
                         <span className="block text-sm italic opacity-70">First author, ACM ICCA 2022</span>
                     </li>
                     <li>
-                        <b className="text-cyan-500">2023</b> <b>Institutional events.</b> I took the question across institutional boundaries: how healthcare providers and government agencies can exchange records under shared policies. I initiated this Bangladesh–Norway collaboration, supported by Research Council of Norway grant 308909 and recorded in Norway’s National Research Archive (<a href="https://nva.sikt.no/registration/0198cc567ba6-4ea10d58-faed-47f1-bac3-62b36f006afb" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">NVA</a>).
+                        <b className="text-cyan-500">2023</b> <b>Institutional events.</b> I took the question across institutional boundaries: how healthcare providers and government agencies can exchange records under shared policies. I initiated this Bangladesh–Norway collaboration, supported by Research Council of Norway grant 308909 and recorded in Norway’s <span className="text-yellow-400 font-bold">National Research Archive</span> (<a href="https://nva.sikt.no/registration/0198cc567ba6-4ea10d58-faed-47f1-bac3-62b36f006afb" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">NVA</a>).
                         <span className="block text-sm italic opacity-70">First author, IEEE Access</span>
                     </li>
                     <li>
@@ -32,8 +32,8 @@ export default function MoreAboutMe() {
                         <span className="block text-sm italic opacity-70">Co-author, WETSEB 2026, co-located with ICSE</span>
                     </li>
                     <li>
-                        <b className="text-cyan-500">2026</b> <b>Contested events.</b> In <a href="https://doi.org/10.21203/rs.3.rs-10608420/v1" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">DORI</a>, what happens when sources disagree about an event that downstream services may already have acted on.
-                        <span className="block text-sm italic opacity-70">First author, accepted at Future Internet</span>
+                        <b className="text-cyan-500">2026</b> <b>Contested events.</b> In <a href="https://doi.org/10.3390/fi18120689" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">DORI</a>, what happens when sources disagree about an event that downstream services may already have acted on. Funded by Forsvaret (<span className="text-yellow-400 font-bold">Norwegian Armed Forces</span>).
+                        <span className="block text-sm italic opacity-70">First author, Future Internet 18(12), 2026</span>
                     </li>
                     <li>
                         <b className="text-cyan-500">2026</b> <b>Trust without disclosure.</b> Extending into applied cryptography: a <a href="https://eprint.iacr.org/2026/2714" target="_blank" rel="noreferrer" className="text-cyan-500 hover:underline">zero-knowledge membership-proof preprint</a> asks how a system can verify roster membership without revealing a member’s secret.
