@@ -26,13 +26,15 @@ export const PUBLICATIONS = [
             {
                 title: (
                     <p>
-                        <b>Md. Ariful Islam</b>, S. Sikder, D. Maitra, Md. Antonin Islam,
-                        A. Y. Raad, M. S. U. Miah, and M. M. I. Khan, “DORI: A Distributed
+                        M.A.Islam, “DORI: A Distributed
                         Observation and Reconciliation Interface for Multi-Source Blockchain
                         Event Synchronization in Cloud-Native Systems”, Future Internet (MDPI),
                         vol. 18, no. 12, art. 689, 2026.{" "}
-                        <strong>Special Issue: </strong>Cloud Computing and Service Computing:
-                        Synergies, Innovations, and Future Directions. DOI:{" "}
+                        <span className="text-yellow-400 font-bold">
+                            Special Issue: Cloud Computing and Service Computing:
+                            Synergies, Innovations, and Future Directions.
+                        </span>{" "}
+                        DOI:{" "}
                         <a
                             href="https://doi.org/10.3390/fi18120689"
                             className="text-cyan-500 hover:underline"
